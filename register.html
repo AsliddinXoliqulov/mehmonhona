@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ro‘yxatdan o‘tish | MehmonxonaUZ</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="logo" href="index.html">MehmonxonaUZ</a>
+      <button id="menuToggle" class="menu-toggle" aria-label="Menyuni ochish">☰</button>
+      <ul id="navLinks" class="nav-links">
+        <li><a href="index.html">Bosh sahifa</a></li>
+        <li><a href="hotels.html">Mehmonxonalar</a></li>
+        <li><button id="themeToggle" class="theme-btn">🌙/☀️</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container auth-page">
+    <div class="auth-card">
+      <h1>Ro‘yxatdan o‘tish</h1>
+      <p>Ma’lumotlaringiz MockAPI `users` resursiga yoziladi (demo loyiha).</p>
+      <form id="registerForm" class="auth-form" novalidate>
+        <label for="name">Ism</label>
+        <input id="name" type="text" name="name" autocomplete="name" required />
+
+        <label for="email">Email</label>
+        <input id="email" type="email" name="email" autocomplete="email" required />
+
+        <label for="password">Parol</label>
+        <input id="password" type="password" name="password" autocomplete="new-password" required />
+
+        <label for="password2">Parolni tasdiqlang</label>
+        <input id="password2" type="password" name="password2" autocomplete="new-password" required />
+
+        <button type="submit" class="btn-primary">Ro‘yxatdan o‘tish</button>
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
+      </form>
+      <p class="auth-footer">Allaqachon akkauntingiz bormi? <a class="text-link" href="login.html">Kirish</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div>
+        <h3>MehmonxonaUZ</h3>
+        <p>Parolni faqat o‘quv maqsadida ishlating.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/auth-nav.js"></script>
+  <script src="js/register.js"></script>
+</body>
+</html>

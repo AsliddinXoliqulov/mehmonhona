@@ -1,0 +1,140 @@
+.auth-page {
+  padding: 32px 0 48px;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.auth-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+
+.auth-card h1 {
+  margin-bottom: 8px;
+}
+
+.auth-card > p {
+  color: var(--muted);
+  margin-bottom: 18px;
+  font-size: 0.95rem;
+}
+
+.auth-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.auth-form input {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 11px 12px;
+  margin-bottom: 14px;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.auth-form button[type="submit"] {
+  width: 100%;
+  margin-top: 6px;
+}
+
+.form-message {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  min-height: 1.4em;
+}
+
+.form-error {
+  color: #c62828;
+}
+
+.form-success {
+  color: #2e7d32;
+}
+
+.auth-footer {
+  margin-top: 16px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.nav-user {
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin-right: 8px;
+}
+
+.btn-link {
+  background: none;
+  border: none;
+  color: var(--primary);
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 8px 4px;
+}
+
+.auth-nav-slot a {
+  margin-right: 10px;
+}
+
+.loading-banner {
+  text-align: center;
+  padding: 24px;
+  color: var(--muted);
+  background: var(--card);
+  border: 1px dashed var(--border);
+  border-radius: 14px;
+  margin-bottom: 16px;
+}
+
+.loading-banner.hidden {
+  display: none;
+}
+
+.users-section {
+  margin-top: 22px;
+}
+
+.users-section h2 {
+  font-size: 1.05rem;
+  margin-bottom: 10px;
+  color: var(--text);
+}
+
+#usersTableWrap {
+  overflow-x: auto;
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.users-table th,
+.users-table td {
+  padding: 10px 10px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+.users-table th {
+  background: rgba(40, 84, 240, 0.08);
+  color: var(--text);
+}
+
+.users-table tr:last-child td {
+  border-bottom: none;
+}

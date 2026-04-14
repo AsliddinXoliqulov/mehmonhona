@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mehmonxonalar | MehmonxonaUZ</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/hotels.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="logo" href="index.html">MehmonxonaUZ</a>
+      <button id="menuToggle" class="menu-toggle" aria-label="Menyuni ochish">☰</button>
+      <ul id="navLinks" class="nav-links">
+        <li><a href="index.html">Bosh sahifa</a></li>
+        <li><a href="hotels.html" class="active">Mehmonxonalar</a></li>
+        <li><button id="themeToggle" class="theme-btn">🌙/☀️</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container hotels-page">
+    <section class="page-title-wrap">
+      <h1>Mehmonxonalar ro'yxati</h1>
+      <p>Qidiruv va filterlar yordamida kerakli mehmonxonani toping.</p>
+    </section>
+
+    <section class="filters">
+      <input id="searchInput" type="text" placeholder="Mehmonxona nomi bo'yicha qidirish..." />
+      <select id="regionFilter">
+        <option value="">Barcha viloyatlar</option>
+      </select>
+      <select id="priceFilter">
+        <option value="">Barcha narxlar</option>
+        <option value="0-70">$0 - $70</option>
+        <option value="71-100">$71 - $100</option>
+        <option value="101-140">$101 - $140</option>
+        <option value="141-1000">$141+</option>
+      </select>
+      <select id="roomTypeFilter">
+        <option value="">Barcha xona turlari</option>
+      </select>
+      <button id="resetFiltersBtn" class="btn-secondary">Tozalash</button>
+    </section>
+
+    <div id="hotelsLoading" class="loading-banner">Mehmonxonalar yuklanmoqda...</div>
+    <p id="resultCount" class="result-count"></p>
+    <section id="hotelsGrid" class="cards-grid"></section>
+  </main>
+
+  <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Tepaga chiqish">↑</button>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div>
+        <h3>MehmonxonaUZ</h3>
+        <p>Qulay qidiruv, tezkor tanlov.</p>
+      </div>
+      <div>
+        <h4>Aloqa</h4>
+        <p>Tel: +998 90 123 45 67</p>
+        <p>Email: info@mehmonxonauz.uz</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/auth-nav.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/hotels.js"></script>
+</body>
+</html>

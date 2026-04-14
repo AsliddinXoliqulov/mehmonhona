@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>O'zbekiston Mehmonxonalari | Bosh sahifa</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="logo" href="index.html">MehmonxonaUZ</a>
+      <button id="menuToggle" class="menu-toggle" aria-label="Menyuni ochish">☰</button>
+      <ul id="navLinks" class="nav-links">
+        <li><a href="index.html" class="active">Bosh sahifa</a></li>
+        <li><a href="hotels.html">Mehmonxonalar</a></li>
+        <li><a href="#aloqa">Aloqa</a></li>
+        <li><button id="themeToggle" class="theme-btn">🌙/☀️</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        
+        <h1>O'zbekiston mehmonxonalari haqida ma'lumot beruvchi tizim</h1>
+        <p>Viloyatlar kesimida mehmonxonalarni ko'ring, solishtiring va batafsil ma'lumot oling.</p>
+        <a class="btn-primary" href="hotels.html">Mehmonxonalarni ko'rish</a>
+        <a class="btn-primary" href="./users.html">Users</a>
+      </div>
+    </section>
+
+    <section class="section container">
+      <h2>Loyiha haqida</h2>
+      <p class="section-text">
+        Ushbu platforma O'zbekistonning turli hududlaridagi mehmonxonalarni bir joyda jamlaydi.
+        Viloyat, narx va xona turi bo'yicha filterlab, sizga mos variantni tez topishingiz mumkin.
+      </p>
+    </section>
+
+    <section class="section container">
+      <div class="section-head">
+        <h2>Mashhur mehmonxonalar</h2>
+        <a href="hotels.html" class="text-link">Barchasini ko'rish</a>
+      </div>
+      <div id="popularHotels" class="cards-grid"></div>
+    </section>
+
+    <section class="section container">
+      <h2>Viloyatlar</h2>
+      <div id="regionsList" class="regions-grid"></div>
+    </section>
+
+    <section class="section container why-us">
+      <h2>Nega aynan biz?</h2>
+      <div class="why-grid">
+        <article class="why-card">
+          <h3>Qulay qidiruv</h3>
+          <p>Filterlar va qidiruv bilan mos mehmonxonani tez toping.</p>
+        </article>
+        <article class="why-card">
+          <h3>Ishonchli ma'lumot</h3>
+          <p>Har bir mehmonxona uchun realga yaqin ma'lumotlar taqdim etiladi.</p>
+        </article>
+        <article class="why-card">
+          <h3>Responsive dizayn</h3>
+          <p>Sayt desktop va mobil qurilmalarda birdek qulay ishlaydi.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Tepaga chiqish">↑</button>
+
+  <footer id="aloqa" class="site-footer">
+    <div class="container footer-content">
+      <div>
+        <h3>MehmonxonaUZ</h3>
+        <p>O'zbekiston bo'ylab mehmonxonalarni oson toping.</p>
+      </div>
+      <div>
+        <h4>Bog'lanish</h4>
+        <p>Tel: +998 90 123 45 67</p>
+        <p>Email: info@mehmonxonauz.uz</p>
+      </div>
+    </div>
+    <p class="copyright">© 2026 MehmonxonaUZ. Barcha huquqlar himoyalangan.</p>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/auth-nav.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
